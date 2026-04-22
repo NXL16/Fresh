@@ -1,16 +1,4 @@
 /*-----------------------------------*\
-  #style.css
-\*-----------------------------------*/
-
-/**
- * copyright 2022 codewithsadee
- */
-
-
-
-
-
-/*-----------------------------------*\
   #CUSTOM PROPERTY
 \*-----------------------------------*/
 
@@ -1527,8 +1515,6 @@ textarea.input-field {
     --fs-1: 4.2rem;
   }
 
-
-
   /**
    * FOOTER
    */
@@ -1540,28 +1526,15 @@ textarea.input-field {
 }
 
 
-
-
-
 /**
  * responsive for larger than 768px screen
  */
 
 @media (min-width: 768px) {
 
-  /**
-   * REUSED STYLE
-   */
-
   .container {
     max-width: 720px;
   }
-
-
-
-  /**
-   * HERO
-   */
 
   .hero {
     position: relative;
@@ -1617,12 +1590,6 @@ textarea.input-field {
     z-index: -1;
   }
 
-
-
-  /**
-   * ABOUT
-   */
-
   .about .container {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -1645,12 +1612,6 @@ textarea.input-field {
     justify-content: flex-start;
   }
 
-
-
-  /**
-   * FOOD MENU
-   */
-
   .food-menu-list {
     grid-template-columns: 1fr 1fr;
   }
@@ -1662,12 +1623,6 @@ textarea.input-field {
   .food-menu-card .card-title {
     text-align: left;
   }
-
-
-
-  /**
-   * CTA
-   */
 
   .cta .container {
     display: grid;
@@ -1688,24 +1643,12 @@ textarea.input-field {
     transform: scale(1.3) translate(90px, 20px);
   }
 
-
-
-  /**
-   * DELIVERY
-   */
-
   .delivery .container {
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
     gap: 50px;
   }
-
-
-
-  /**
-   * BANNER
-   */
 
   .banner-list {
     grid-template-columns: repeat(4, 1fr);
@@ -1722,12 +1665,6 @@ textarea.input-field {
     height: 220px;
   }
 
-
-
-  /**
-   * BLOG
-   */
-
   .blog-list {
     grid-template-columns: 1fr 1fr;
   }
@@ -1736,21 +1673,11 @@ textarea.input-field {
     height: 100%;
   }
 
-
-
-  /**
-   * FOOTER
-   */
-
   .input-wrapper {
     grid-template-columns: 1fr 1fr;
   }
 
 }
-
-
-
-
 
 /**
  * responsive for larger than 992px screen
@@ -1820,10 +1747,6 @@ textarea.input-field {
     border-block-end: none;
   }
 
-  /**
-   * HERO
-   */
-
   .hero {
     min-height: 660px;
     display: grid;
@@ -1854,12 +1777,6 @@ textarea.input-field {
     transform: scale(1.4) translate(20px, -20px);
   }
 
-
-
-  /**
-   * FOOD MENU
-   */
-
   .food-menu-list {
     grid-template-columns: repeat(3, 1fr);
   }
@@ -1870,12 +1787,6 @@ textarea.input-field {
     flex-direction: column;
     gap: 46px;
   }
-
-
-
-  /**
-   * CTA
-   */
 
   .cta-img {
     transform: scale(1.4) translate(20px, 40px);
@@ -1889,12 +1800,6 @@ textarea.input-field {
     line-height: 1.2;
   }
 
-
-
-  /**
-   * BANNER
-   */
-
   .banner-lg .banner-title {
     --fs-1: 3.6rem;
     letter-spacing: -2px;
@@ -1905,21 +1810,9 @@ textarea.input-field {
     --fs-2: 3.2rem;
   }
 
-
-
-  /**
-   * TESTIMONIALS
-   */
-
   .testi-list {
     padding-block-end: 0;
   }
-
-
-
-  /**
-   * BLOG
-   */
 
   .blog-list {
     grid-template-columns: repeat(3, 1fr);
@@ -1928,12 +1821,6 @@ textarea.input-field {
   .blog-card .card-title {
     --fs-3: 2.2rem;
   }
-
-
-
-  /**
-   * FOOTER
-   */
 
   .footer-top .container {
     grid-template-columns: 1fr 1fr 1fr 1.6fr;
@@ -1956,29 +1843,14 @@ textarea.input-field {
 
 }
 
-
-
-
-
 /**
  * responsive for larger than 1200px screen
  */
 
 @media (min-width: 1200px) {
-
-  /**
-   * REUSED STYLE
-   */
-
   .container {
     max-width: 1200px;
   }
-
-
-
-  /**
-   * HERO
-   */
 
   .hero {
     min-height: 770px;
@@ -1994,21 +1866,9 @@ textarea.input-field {
     min-width: calc(25% - 7.5px);
   }
 
-
-
-  /**
-   * ABOUT
-   */
-
   .about .container {
     gap: 60px;
   }
-
-
-
-  /**
-   * CTA
-   */
 
   .cta {
     --section-padding: 60px;
@@ -2018,21 +1878,9 @@ textarea.input-field {
     max-width: 18ch;
   }
 
-
-
-  /**
-   * BANNER
-   */
-
   .banner-md .banner-item-content {
     left: 55%;
   }
-
-
-
-  /**
-   * FOOTER
-   */
 
   .footer-top .container {
     grid-template-columns: 1.4fr 1fr 1fr 1.6fr;
@@ -2043,7 +1891,6 @@ textarea.input-field {
 .hello {
   background-image: url(./assets/images/hero-bg.jpg);
 }
-
 
 /* --- SIDE CART DRAWER --- */
 .cart-drawer {
@@ -2243,7 +2090,6 @@ textarea.input-field {
   height: 100px;
 }
 
-/* Bộ chọn số lượng nằm gọn trên ảnh món ăn */
 .qty-on-card {
   position: absolute;
   bottom: 10px;
@@ -2271,7 +2117,6 @@ textarea.input-field {
   text-align: center;
 }
 
-/* Badge số lượng ở Header */
 .cart-badge {
   position: absolute;
   top: -5px;
@@ -2289,7 +2134,6 @@ textarea.input-field {
   border-radius: 50%;
 }
 
-/* Nếu bạn muốn nút số lượng (+ -) nằm cạnh hoặc trên ảnh */
 .qty-selector-homepage {
   display: flex;
   align-items: center;

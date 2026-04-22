@@ -585,7 +585,6 @@ export default function App() {
 
           <section className="section food-menu" id="food-menu">
             <div className="container">
-              {/* Bộ lọc Buttons */}
               <ul className="fiter-list">
                 {["All", "Pizza", "Burger", "Chicken"].map((cat) => (
                   <li key={cat}>
@@ -613,7 +612,6 @@ export default function App() {
                         />
 
                         <div className="qty-on-card">
-                          {/* Sử dụng product object để khớp với hàm updateQuantity hiện tại của bạn */}
                           <button onClick={() => updateQuantity(product, -1)}>
                             -
                           </button>
